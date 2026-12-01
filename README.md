@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # G0681: Geyser Abacus
 
 A commercial-grade 2D sci-fi geothermal puzzle-arcade game built with modular HTML5 Canvas 2D, ES6 Modules, procedural Web Audio synthesis, and persistent local progression.
@@ -22,3 +23,6 @@ python -m http.server 8080
 ```
 
 Open `http://localhost:8080` in your browser.
+=======
+# Geyser_Abacus
+>>>>>>> 28418d2d6a136da72a01307b6dfa1798a80b86d0
