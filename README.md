@@ -20,8 +20,5 @@ How to Run Locally
 cd G0681_Geyser_Abacus
 python -m http.server 8080
 ```
-
-Open `http://localhost:8080` in your browser.
 =======
 # Geyser_Abacus
-
