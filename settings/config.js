@@ -20,5 +20,5 @@ export const ACHIEVEMENTS_LIST = [
   { id: "lvl1_clear", title: "Basin Stabilized", desc: "Clear Level 1: Calm Geothermal Basin." },
   { id: "lvl2_clear", title: "Split-Lane Master", desc: "Clear Level 2: Split-Lane Eruption Basin." },
   { id: "perfect_rig", title: "Zero Vent Leaks", desc: "Complete any level with 100% rig integrity." },
-  { id: "high_roller", title: "Exosphere Accountant", desc: "Score over 5,000 points in a single run." }
-];
+  { id: "high_roller", title: "Exosphere Accountant", desc: "Score over 5,points in a single run." }
+]
