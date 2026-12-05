@@ -268,7 +268,7 @@ export class UIManager {
             <button class="btn btn-howto" id="btn-pause-howto">HOW TO PLAY</button>
             <button class="btn" id="btn-restart">RESTART SECTOR</button>
             <button class="btn" id="btn-pause-settings">SETTINGS</button>
-            <button class="btn btn-danger" id="btn-quit">SAVE & EXIT TO MENU</button>
+            <button class="btn btn-danger" id="btn-quit">SAVE & EXIT TO MAIN MENU</button>
           </div>
         </div>
       </div>
