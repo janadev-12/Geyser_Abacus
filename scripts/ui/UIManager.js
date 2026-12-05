@@ -245,7 +245,7 @@ export class UIManager {
             Features procedural Web Audio synthesis, spring-interpolated soroban abacus physics, split-lane geyser hazards, and persistent local progression.
           </p>
           <div style="margin:14px 0;padding:12px;border-radius:8px;background:rgba(255,255,255,0.04);text-align:left;line-height:1.6;">
-            <div><strong>Creator / Developer:</strong> JANAVANTH R GITHUB(janadev-12)</div>
+            <div><strong>Creator / Developer:</strong> JANAVANTH R GITHUB : (janadev-12)</div>
             <div><strong>Role:</strong> Game Design, Canvas Engine &amp; Audio Architecture</div>
             <div><strong>Platform:</strong> HTML5 Canvas 2D, ES6 Modules &amp; Web Audio</div>
             <div><strong>Repository:</strong> github.com/janadev-12/Geyser_Abacus</div>
