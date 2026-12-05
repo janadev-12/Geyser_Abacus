@@ -261,10 +261,10 @@ export class UIManager {
     this.container.innerHTML = `
       <div class="overlay-panel">
         <div class="studio-card" style="max-width:460px;">
-          <div class="title-badge"> SYSTEM PAUSED </div>
+          <div class="title-badge">SYSTEM PAUSED </div>
           <h2 style="margin-bottom:18px;">Rig Operations Halted</h2>
           <div style="display:flex; flex-direction:column; gap:10px;">
-            <button class="btn btn-primary" id="btn-resume">RESUME OPERATIONS</button>
+            <button class="btn btn-primary" id="btn-resume">RESUME OPERATION</button>
             <button class="btn btn-howto" id="btn-pause-howto">HOW TO PLAY</button>
             <button class="btn" id="btn-restart">RESTART SECTOR</button>
             <button class="btn" id="btn-pause-settings">SETTINGS</button>
